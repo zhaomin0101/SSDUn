@@ -6,4 +6,4 @@ The hyperspectral datasets used in our experiments can be accessed via the follo
 - **MUUFL Gulfport**: Archived on Zenodo at [https://doi.org/10.5281/zenodo.1186326](https://doi.org/10.5281/zenodo.1186326).
 - **Bare Soil (EnMAP)**: Archived on Zenodo at [https://doi.org/10.5281/zenodo.15962350](https://doi.org/10.5281/zenodo.15962350).
 
-If you have any questions, please contact me at minzhao@mail.nwpu.edu.cn.
+If you have any questions, please feel free to contact me at minzhao@mail.nwpu.edu.cn.
